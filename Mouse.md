@@ -1,5 +1,5 @@
 * **GetPosition()**
-  - Return the cursor's position
+  - Get the cursor's position, return Point
 
 * **SetPosition(int x, int y)**
   - Set the cursor's position at the indicated position, return bool
