@@ -9,3 +9,6 @@
 
 * **SetSize(string processName, int width, int height)**
   - Set the window's size with the indicated process name to the indicated size, return bool
+
+* **Exist(string processName)**
+  - Check if a process exist with the indicated process name, return bool
