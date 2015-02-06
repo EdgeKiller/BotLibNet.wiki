@@ -9,6 +9,3 @@
 
 * **SetSize(string processName, int width, int height)**
   - Set the window's size with the indicated process name to the indicated size, return bool
-
-* **GetRectangle(string processName)**
-  - Get the rectangle of the window with the indicated process name, return *ref* rect
